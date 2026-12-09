@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+int main()
+{
+    float amount, discount, payable;
+
+    printf("Enter amount: ");
+    scanf("%f", &amount);
+
+    if (amount < 0)
+    {
+        printf("Invalid Amount");
+    }
+    else if (amount >= 10000)
+    {
+        discount = amount * 20 / 100;
+    }
+    else if (amount >= 5000)
+    {
+        discount = amount * 15 / 100;
+    }
+    else if (amount >= 1000)
+    {
+        discount = amount * 10 / 100;
+    }
+    else
+    {
+        discount = 0;
+    }
+
+    if (amount >= 0)
+    {
+        payable = amount - discount;
+
+        printf("Actual Amount = %.2f\n", amount);
+        printf("Discount Amount = %.2f\n", discount);
+        printf("Payable Amount = %.2f", payable);
+    }
+
+    return 0;
+}
